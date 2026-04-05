@@ -1,14 +1,101 @@
 <?xml version="1.0" encoding="UTF-8"?>
 
-<?import java.lang.*?>
-<?import java.util.*?>
-<?import javafx.scene.*?>
-<?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.geometry.Insets?>
 
-<AnchorPane xmlns="http://javafx.com/javafx"
-            xmlns:fx="http://javafx.com/fxml"
-            fx:controller="com.example.demo1.HelloController"
-            prefHeight="400.0" prefWidth="600.0">
+<BorderPane xmlns:fx="http://javafx.com/fxml" prefWidth="1000" prefHeight="600">
 
-</AnchorPane>
+    <!-- LEFT SIDEBAR -->
+    <left>
+        <VBox spacing="15" style="-fx-background-color: #1f2a36;" prefWidth="200">
+            <padding>
+                <Insets top="20" left="10"/>
+            </padding>
+
+            <Label text="ASSISTANT" style="-fx-text-fill: white; -fx-font-size: 18;"/>
+
+            <Label text="Bonjour, Rayan" style="-fx-text-fill: #a0b3c5;"/>
+
+            <Button text="Dashboard"/>
+            <Button text="Études"/>
+            <Button text="Workout"/>
+            <Button text="Cooking"/>
+            <Button text="Travels"/>
+            <Button text="Salary"/>
+            <Button text="Paramètres"/>
+        </VBox>
+    </left>
+
+    <!-- MAIN CONTENT -->
+    <center>
+        <VBox spacing="20" style="-fx-background-color: #2b3a4a;">
+            <padding>
+                <Insets top="20" left="20" right="20"/>
+            </padding>
+
+            <Label text="INTELLIGENT ASSISTANT - YOUR PERSONAL OVERVIEW"
+                   style="-fx-text-fill: white; -fx-font-size: 20;"/>
+
+            <!-- GRID DASHBOARD -->
+            <GridPane hgap="20" vgap="20">
+
+                <!-- CARD 1 -->
+                <VBox style="-fx-background-color: #3b6ea5; -fx-background-radius: 10;"
+                      spacing="10" prefWidth="200" prefHeight="120">
+                    <padding><Insets top="10" left="10"/></padding>
+                    <Label text="Priorité Études" style="-fx-text-fill: white;"/>
+                    <Label text="EXAMEN JAVA PROCHAIN" style="-fx-text-fill: white;"/>
+                    <Button text="Ouvrir supports"/>
+                </VBox>
+
+                <!-- CARD 2 -->
+                <VBox style="-fx-background-color: #3fa76d; -fx-background-radius: 10;"
+                      spacing="10">
+                    <padding><Insets top="10" left="10"/></padding>
+                    <Label text="Workout"/>
+                    <Label text="Focus Pectoraux"/>
+                    <Button text="Lancer séance"/>
+                </VBox>
+
+                <!-- CARD 3 -->
+                <VBox style="-fx-background-color: #d4a62a; -fx-background-radius: 10;"
+                      spacing="10">
+                    <padding><Insets top="10" left="10"/></padding>
+                    <Label text="Anti-Gaspillage"/>
+                    <Label text="Œufs expirés demain"/>
+                    <Button text="Voir recette"/>
+                </VBox>
+
+                <!-- CARD 4 -->
+                <VBox style="-fx-background-color: #8e5bd9; -fx-background-radius: 10;"
+                      spacing="10">
+                    <padding><Insets top="10" left="10"/></padding>
+                    <Label text="Voyage"/>
+                    <Label text="Paris - 10 jours"/>
+                    <Button text="Valider"/>
+                </VBox>
+
+                <!-- CARD 5 -->
+                <VBox style="-fx-background-color: #e67e22; -fx-background-radius: 10;"
+                      spacing="10">
+                    <padding><Insets top="10" left="10"/></padding>
+                    <Label text="Finance"/>
+                    <Label text="Reste: 450 TND"/>
+                    <Button text="Alerte"/>
+                </VBox>
+
+                <!-- CARD 6 -->
+                <VBox style="-fx-background-color: #7f8c8d; -fx-background-radius: 10;"
+                      spacing="10">
+                    <padding><Insets top="10" left="10"/></padding>
+                    <Label text="Système"/>
+                    <Label text="Backup OK"/>
+                    <Button text="Stats"/>
+                </VBox>
+
+            </GridPane>
+        </VBox>
+    </center>
+
+</BorderPane>
